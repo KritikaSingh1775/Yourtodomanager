@@ -193,26 +193,6 @@ Backend:  http://localhost:8000
 
 ---
 
-## 📸 Screenshots
-
-### Dashboard
-
-![Dashboard](./assets/TodoDashboard.png)
-
-### Create Todo
-
-![Create Todo](./assets/NewTodoForm.png)
-
-### Register
-
-![Register](./assets/Register.png)
-
-### Login
-
-![Login](./assets/Login.png)
-
----
-
 ## 📡 API Endpoints
 
 ### Authentication
